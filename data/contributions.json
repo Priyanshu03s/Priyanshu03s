@@ -1,25 +1,25 @@
 {
   "username": "Priyanshu03s",
-  "generated_at": "2026-12-27T12:27:46Z",
+  "generated_at": "2026-12-28T15:17:22Z",
   "range": {
-    "start": "2025-12-28",
-    "end": "2026-12-27"
+    "start": "2025-12-29",
+    "end": "2026-12-28"
   },
   "total_contributions": 15,
   "active_days": 15,
   "avg_per_active_day": 1.0,
   "current_streak": {
     "length": 15,
-    "start": "2026-12-13",
-    "end": "2026-12-27"
+    "start": "2026-12-14",
+    "end": "2026-12-28"
   },
   "longest_streak": {
     "length": 15,
-    "start": "2026-12-13",
-    "end": "2026-12-27"
+    "start": "2026-12-14",
+    "end": "2026-12-28"
   },
   "best_day": {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "count": 1
   },
   "monthly": [
@@ -77,11 +77,6 @@
     }
   ],
   "days": [
-    {
-      "date": "2025-12-28",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-29",
       "count": 0,
@@ -1829,8 +1824,8 @@
     },
     {
       "date": "2026-12-13",
-      "count": 1,
-      "level": 1
+      "count": 0,
+      "level": 0
     },
     {
       "date": "2026-12-14",
@@ -1899,6 +1894,11 @@
     },
     {
       "date": "2026-12-27",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-12-28",
       "count": 1,
       "level": 1
     }
